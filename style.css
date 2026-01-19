@@ -1,0 +1,474 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #fff;
+  color: black;
+}
+
+/* navbar section */
+/* #navbar::before {
+  content: "";
+  position: absolute;
+  top: 0px;
+  height: 18%;
+  width: 100%;
+  background-color: #a9610b;
+  opacity: 0.3;
+  z-index: -1;
+} */
+
+#navbar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  position: fixed;
+  background-color: #d4bc9f;
+  top: 0px;
+
+}
+
+#navbar img {
+  width: 150px;
+  height: 100px;
+  transition-property: all;
+  transition-duration: 1s;
+}
+
+#navbar img:hover {
+  transform: scale(0.9);
+}
+
+#navul {
+  display: flex;
+  list-style: none;
+  justify-content: center;
+  align-items: center;
+}
+
+#navul li a {
+  text-decoration: none;
+  color: black;
+  padding: 2px 13px;
+}
+
+#navul li a:active,
+#navul li a:hover {
+  text-decoration: underline;
+  color: brown;
+}
+
+#navul li {
+  font-size: 1.2rem;
+  font-family: "Bree Serif", serif
+}
+
+/* home section */
+#home::before {
+  content: "";
+  position: absolute;
+  background: url(../IMG/bg1.jpg.jpg)no-repeat center center/cover;
+  height: 600px;
+  width: 100%;
+  opacity: 0.8;
+  z-index: -1;
+
+}
+
+#home {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 600px;
+}
+
+.center {
+  align-items: center;
+}
+
+.h1-primary {
+  font-family: "Bree Serif", serif;
+  font-size: 2.7rem;
+  color: black;
+  font-weight: lighter;
+}
+
+.p-primary {
+  font-family: "Bree Serif", serif;
+  font-size: 1.7rem;
+  color: black;
+  font-weight: lighter;
+}
+
+.btn {
+  padding: 10px 18px;
+  margin: 10px;
+  font-family: "Bree Serif", serif;
+  border-radius: 10px;
+  font-size: 1rem;
+
+}
+
+.btn:hover {
+  background-color: #d4bc9f;
+  cursor: pointer;
+}
+
+/* About Us section */
+
+#aboutus {
+  height: 672px;
+
+}
+
+#aboutus::before {
+  content: "";
+  background: url(../IMG/mainchef.jpg)no-repeat center center/cover;
+  position: absolute;
+  width: 100%;
+  height: 670px;
+  width: 100%;
+  opacity: 0.8;
+  z-index: -1;
+}
+
+#aboutus .uscontainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+}
+
+#aboutus .us {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 837px;
+  height: 116px;
+  background-color: #dfd6cb;
+  border-radius: 4px;
+  margin: 5px;
+}
+
+.h1-secondary {
+  font-family: "Bree Serif", serif;
+  font-size: 3.2rem;
+  font-weight: lighter;
+  margin-bottom: 30px;
+  color: white;
+  margin-left: 10px;
+}
+
+.us h2 {
+  font-size: 1.7rem;
+}
+
+.p-secondary {
+  font-family: "Bree Serif", serif;
+  text-align: center;
+  font-weight: lighter;
+  text-align: center;
+}
+
+/* Menu Bar section */
+#menubar::before {
+  content: "";
+  background: url(../IMG/menubg.jpg)no-repeat center center/cover;
+  position: absolute;
+  width: 100%;
+  height: 1064px;
+  opacity: 0.7;
+  z-index: -1;
+}
+
+#menubar {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  /* background-color: #dfd6cb; */
+}
+
+#menubar h1 {
+  color: black;
+}
+
+.menu {
+  width: 95%;
+  height: 300px;
+  display: flex;
+  align-items: center;
+  margin: 10px;
+  border-radius: 10px;
+}
+
+.menutype {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  width: 350px;
+  height: 305px;
+  border: 2px solid #8f7777;
+  margin: 6px;
+  border-radius: 10px;
+  background-color: #ded2c5;
+}
+
+.h-tertiary {
+  font-family: "Bree Serif", serif;
+  font-weight: lighter;
+  font-size: 1.8rem;
+
+}
+
+.pic {
+  width: 200px;
+  height: 150px;
+
+}
+
+.items {
+
+  font-family: "Bree Serif", serif;
+}
+
+
+/* chefs specials section */
+#chefspecials::before {
+  content: "";
+  background: url(https://cdn.pixabay.com/photo/2015/08/16/12/38/man-890885_1280.jpg)no-repeat center center/cover;
+  position: absolute;
+  width: 100%;
+  height: 941px;
+  opacity: 0.7;
+  z-index: -1;
+
+}
+
+#chefspecials h1 {
+  color: white;
+}
+
+.container1 {
+  display: flex;
+  height: 500px;
+
+}
+
+.container1 img {
+  height: 500px;
+  width: 500px;
+}
+
+.container1 .description {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 433px;
+  width: 850px;
+
+
+}
+
+.description p {
+  font-size: 1.5rem;
+  font-family: "Bree Serif", serif;
+  text-align: center;
+  font-weight: lighter;
+}
+
+.description h2 {
+  font-size: 4rem;
+  font-family: "Bree Serif", serif;
+  font-weight: lighter;
+}
+
+.container2 {
+  display: flex;
+  justify-content: center;
+}
+
+.subcontainer {
+  width: 500px;
+  height: 300px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin: 20px;
+  border: 2px solid rgb(125, 121, 129);
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.subcontainer h2 {
+  font-size: 2rem;
+}
+
+.subcontainer p {
+  font-size: 1.3rem;
+
+}
+
+/* section reservation/online delivery */
+#reserve::before {
+  content: "";
+  position: absolute;
+  background: url(../IMG/reservebackground.jpg)no-repeat center center/cover;
+  width: 100%;
+  height: 570px;
+  opacity: 0.9;
+  z-index: -1;
+}
+
+#reserve {
+  display: flex;
+  /* justify-content: center; */
+  flex-direction: column;
+  align-items: center;
+  height: 570px;
+}
+
+#reserve h1 {
+  font-size: 4.5rem;
+  font-weight: 200px;
+  color: rgb(25, 24, 24);
+}
+
+#reserve .form {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 970px;
+  height: 300px;
+  margin: 10px;
+
+}
+
+.label {
+  font-family: "Bree Serif", serif;
+  font-size: 1.5rem;
+
+}
+
+.text {
+  font-family: "Bree Serif", serif;
+  font-size: 1rem;
+  padding: 9px;
+  margin: 10px;
+  border-radius: 8px;
+
+}
+
+.form #person {
+  padding: 5px;
+  border-radius: 4px;
+}
+
+/* contact us section */
+#contactus {
+  height: 556px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 34px;
+
+}
+
+#contactus::before {
+  content: "";
+  position: absolute;
+  background: url(../IMG/contact\ us.jpg)no-repeat center center/cover;
+  opacity: 0.7;
+
+  width: 100%;
+  height: 556px;
+  z-index: -1;
+}
+
+.contactform {
+  display: flex;
+  flex-direction: column;
+  margin-left: 20px;
+  height: 434px;
+  width: 429px;
+}
+
+.contactlabel {
+  font-family: "Bree Serif", serif;
+  font-size: 1.2rem;
+
+}
+
+.contacttext {
+  font-family: "Bree Serif", serif;
+  font-size: 1.2rem;
+  width: 400px;
+  padding: 4px;
+  border-radius: 5px;
+  font-weight: lighter;
+}
+
+.textarea{
+  font-family: "Bree Serif", serif;
+  font-size: 1.2rem;
+  width: 400px;
+  height: 200px;
+}
+.info{
+  width: 600px;
+  height: 430px;
+  display: flex;
+  flex-direction: column;
+ align-items: center;
+}
+.map{
+  height: 300px;
+  width: 300px;
+}
+.images{
+  display: flex;
+  width: 400px;
+  height: auto;
+  align-items: center;
+  justify-content: center;
+}
+.info .logo{
+  width: 120px;
+  height:90px;
+}
+.info #insta{
+  width: 100px;
+  height: auto;
+}
+.adress{
+  font-family: "Bree Serif", serif;
+  font-size: 1.2rem;
+}
+footer{
+  background-color: black;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+}
+footer p{
+  color: white;
+}
